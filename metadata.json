@@ -1,0 +1,8 @@
+{
+  "name": "ViewCreator AI Platform",
+  "description": "An all-in-one AI content automation ecosystem for creators, featuring autonomous agents, viral clipping tools, and CTR-optimized visual generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
